@@ -1,4 +1,4 @@
-# ⚡ Industrial Energy Waste Detection System
+# Industrial Energy Waste Detection System
 
 An AI-powered web application that detects potential energy waste in industrial facilities using **Isolation Forest** anomaly detection.
 Built as the capstone project of the **Samsung Innovation Campus (SIC) – AI Course** (Oct – Dec 2025).
